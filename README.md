@@ -5,6 +5,13 @@ Set the flat utility rate, tax, fixed monthly charge and meter-read day on a
 line, instead of clicking through its Footprints web UI. Standard-library
 Python 3.8+, no dependencies.
 
+## Why this exists
+
+The TED 5000's built-in settings pages were written for browsers of its era.
+In a modern browser you can view the gateway's pages, but changes to the utility
+rate settings can't be saved. This tool talks to the gateway's settings API
+directly, the same way the web UI does, so you can still make those changes.
+
 ## Install
 
 Needs only Python 3.8+. Either download the single file:
