@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ted5000-config"
+version = "0.1.0"
+description = "Set the flat utility rate on a TED 5000 energy gateway from the command line"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[project.scripts]
+ted5000-config = "ted5000_config:main"
+
+[tool.setuptools]
+py-modules = ["ted5000_config"]
